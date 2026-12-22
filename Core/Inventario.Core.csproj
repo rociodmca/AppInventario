@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Data\AppDbContext.cs" Link="Data\AppDbContext.cs" />
+    <Compile Include="..\Services\InventoryService.cs" Link="Services\InventoryService.cs" />
+    <Compile Include="..\Services\CatalogService.cs" Link="Services\CatalogService.cs" />
+  </ItemGroup>
+</Project>

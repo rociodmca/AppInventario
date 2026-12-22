@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="Inventario.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Iniciar sesión">
+    <ScrollView>
+        <VerticalStackLayout Padding="28" Spacing="14" VerticalOptions="Center">
+            <Label Text="Inventario" FontSize="32" FontAttributes="Bold" HorizontalOptions="Center" />
+            <Label Text="Conéctate al servicio privado de tu inventario." HorizontalOptions="Center" />
+            <Entry x:Name="ServerEntry" Placeholder="Dirección del servicio (https://...)" Keyboard="Url" />
+            <Entry x:Name="EmailEntry" Placeholder="Correo electrónico" Keyboard="Email" />
+            <Entry x:Name="PasswordEntry" Placeholder="Contraseña" IsPassword="True" />
+            <Button x:Name="LoginButton" Text="Iniciar sesión" Clicked="LoginButton_Clicked" />
+            <ActivityIndicator x:Name="BusyIndicator" IsRunning="False" IsVisible="False" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

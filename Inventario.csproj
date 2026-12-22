@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net11.0-android;net11.0-windows10.0.19041.0</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <WindowsPackageType>None</WindowsPackageType>
+    <ApplicationTitle>Inventario</ApplicationTitle>
+    <ApplicationId>com.rociodmca.inventario</ApplicationId>
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Inventario</AssemblyName>
+    <RootNamespace>Inventario</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Maui.Controls" Version="11.0.0" />
+    <ProjectReference Include="Core\Inventario.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Api\**\*.cs;Core\**\*.cs;Data\AppDbContext.cs;Services\InventoryService.cs;Services\CatalogService.cs;Inventario.Tests\**\*.cs" />
+    <MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#315A7D" />
+    <MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#315A7D" BaseSize="128,128" />
+  </ItemGroup>
+</Project>
